@@ -1,3 +1,7 @@
+## 0.3.0 (unreleased)
+
+- Dropped support for PHP < 8.3
+
 ## 0.2.1 (2026-11-05)
 
 - Updated RDKit to 2026.09.2
